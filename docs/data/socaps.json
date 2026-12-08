@@ -1,1062 +1,1062 @@
 {
-  "cifras": "2026-09-30",
-  "publicado": "Corte 16 Nov 2026",
-  "source_url": "https://portafolioinfo.cnbv.gob.mx/PortafolioInformacion/NICAP_SOCAPS_202609.pdf",
-  "index": 297.25,
+  "cifras": "2026-10-31",
+  "publicado": "Corte 08 Dec 2026",
+  "source_url": "https://portafolioinfo.cnbv.gob.mx/PortafolioInformacion/NICAP_SOCAPS_202610.pdf",
+  "index": 297.63,
   "min_regulatorio": ">100%",
   "rows": [
     {
       "name": "Seficroc",
-      "capital": 4537609,
-      "req": 139230,
-      "nicap": 3259.07,
+      "capital": 4647955,
+      "req": 129031,
+      "nicap": 3602.2,
       "cat": "1"
     },
     {
       "name": "Xochitlán",
-      "capital": 15449026,
-      "req": 1113733,
-      "nicap": 1387.14,
+      "capital": 15247954,
+      "req": 1130193,
+      "nicap": 1349.15,
       "cat": "1"
     },
     {
       "name": "Elota",
-      "capital": 13633139,
-      "req": 1012840,
-      "nicap": 1346.03,
+      "capital": 12942682,
+      "req": 985781,
+      "nicap": 1312.94,
       "cat": "1"
     },
     {
       "name": "Magdalena",
-      "capital": 25610914,
-      "req": 1963423,
-      "nicap": 1304.4,
+      "capital": 25420494,
+      "req": 1969033,
+      "nicap": 1291.01,
       "cat": "1"
     },
     {
       "name": "Amealco",
-      "capital": 16349074,
-      "req": 1592519,
-      "nicap": 1026.62,
+      "capital": 16483679,
+      "req": 1615706,
+      "nicap": 1020.22,
       "cat": "1"
     },
     {
       "name": "Dolores Hidalgo",
-      "capital": 966563064,
-      "req": 108899260,
-      "nicap": 887.58,
+      "capital": 978708388,
+      "req": 108976846,
+      "nicap": 898.09,
       "cat": "1"
     },
     {
       "name": "Ejidos de Xalisco",
-      "capital": 26563167,
-      "req": 3059964,
-      "nicap": 868.09,
-      "cat": "1"
-    },
-    {
-      "name": "Minatitlán",
-      "capital": 68115686,
-      "req": 8938158,
-      "nicap": 762.08,
+      "capital": 26769762,
+      "req": 3174134,
+      "nicap": 843.37,
       "cat": "1"
     },
     {
       "name": "San Miguel de Allende",
-      "capital": 311780555,
-      "req": 40959445,
-      "nicap": 761.19,
+      "capital": 317068897,
+      "req": 41232523,
+      "nicap": 768.98,
       "cat": "1"
     },
     {
       "name": "Rioverde",
-      "capital": 375011565,
-      "req": 49742152,
-      "nicap": 753.91,
+      "capital": 379987230,
+      "req": 49987887,
+      "nicap": 760.16,
+      "cat": "1"
+    },
+    {
+      "name": "Minatitlán",
+      "capital": 68489701,
+      "req": 9030534,
+      "nicap": 758.42,
       "cat": "1"
     },
     {
       "name": "San José Iturbide",
-      "capital": 576076320,
-      "req": 77725188,
-      "nicap": 741.17,
+      "capital": 582930051,
+      "req": 77816323,
+      "nicap": 749.11,
       "cat": "1"
     },
     {
       "name": "Tangamandapio",
-      "capital": 82344432,
-      "req": 11913490,
-      "nicap": 691.19,
+      "capital": 83002496,
+      "req": 12079852,
+      "nicap": 687.12,
       "cat": "1"
     },
     {
       "name": "Epitacio Huerta",
-      "capital": 179841938,
-      "req": 26211150,
-      "nicap": 686.13,
+      "capital": 182139181,
+      "req": 26734020,
+      "nicap": 681.3,
       "cat": "1"
     },
     {
       "name": "El Limón",
-      "capital": 55923869,
-      "req": 8850652,
-      "nicap": 631.86,
-      "cat": "1"
-    },
-    {
-      "name": "Dos Ríos",
-      "capital": 31174609,
-      "req": 4956288,
-      "nicap": 628.99,
-      "cat": "1"
-    },
-    {
-      "name": "San Gabriel",
-      "capital": 78687399,
-      "req": 12684227,
-      "nicap": 620.36,
-      "cat": "1"
-    },
-    {
-      "name": "Apaseo el Alto",
-      "capital": 1347347796,
-      "req": 217844883,
-      "nicap": 618.49,
+      "capital": 56403908,
+      "req": 8760927,
+      "nicap": 643.81,
       "cat": "1"
     },
     {
       "name": "Purépero",
-      "capital": 190580893,
-      "req": 30819135,
-      "nicap": 618.38,
-      "cat": "1"
-    },
-    {
-      "name": "Lachao",
-      "capital": 61422905,
-      "req": 9984094,
-      "nicap": 615.21,
-      "cat": "1"
-    },
-    {
-      "name": "Maravatío",
-      "capital": 152376132,
-      "req": 24864904,
-      "nicap": 612.82,
-      "cat": "1"
-    },
-    {
-      "name": "Ciudad Hidalgo",
-      "capital": 57638706,
-      "req": 9503305,
-      "nicap": 606.51,
-      "cat": "1"
-    },
-    {
-      "name": "Nueva Atemajac",
-      "capital": 8936144,
-      "req": 1489878,
-      "nicap": 599.79,
-      "cat": "1"
-    },
-    {
-      "name": "Coopdesarrollo",
-      "capital": 1789336527,
-      "req": 301865458,
-      "nicap": 592.76,
-      "cat": "1"
-    },
-    {
-      "name": "Teocaltiche",
-      "capital": 61921893,
-      "req": 10604795,
-      "nicap": 583.9,
+      "capital": 192097035,
+      "req": 30162025,
+      "nicap": 636.88,
       "cat": "1"
     },
     {
       "name": "San Miguel Huimilpan",
-      "capital": 82198411,
-      "req": 14313580,
-      "nicap": 574.27,
+      "capital": 85529154,
+      "req": 13785565,
+      "nicap": 620.43,
+      "cat": "1"
+    },
+    {
+      "name": "Apaseo el Alto",
+      "capital": 1360210654,
+      "req": 219974182,
+      "nicap": 618.35,
+      "cat": "1"
+    },
+    {
+      "name": "Dos Ríos",
+      "capital": 31443832,
+      "req": 5101098,
+      "nicap": 616.41,
+      "cat": "1"
+    },
+    {
+      "name": "San Gabriel",
+      "capital": 78091647,
+      "req": 12678576,
+      "nicap": 615.93,
+      "cat": "1"
+    },
+    {
+      "name": "Maravatío",
+      "capital": 153811695,
+      "req": 25051792,
+      "nicap": 613.97,
+      "cat": "1"
+    },
+    {
+      "name": "Lachao",
+      "capital": 62351774,
+      "req": 10243574,
+      "nicap": 608.69,
+      "cat": "1"
+    },
+    {
+      "name": "Ciudad Hidalgo",
+      "capital": 57813392,
+      "req": 9613407,
+      "nicap": 601.38,
+      "cat": "1"
+    },
+    {
+      "name": "Coopdesarrollo",
+      "capital": 1809164360,
+      "req": 304852198,
+      "nicap": 593.46,
+      "cat": "1"
+    },
+    {
+      "name": "Teocaltiche",
+      "capital": 63461325,
+      "req": 10777844,
+      "nicap": 588.81,
       "cat": "1"
     },
     {
       "name": "Tepoztlán",
-      "capital": 38074719,
-      "req": 6647052,
-      "nicap": 572.81,
+      "capital": 38721486,
+      "req": 6681259,
+      "nicap": 579.55,
       "cat": "1"
     },
     {
       "name": "El Rosario",
-      "capital": 95619720,
-      "req": 16768460,
-      "nicap": 570.24,
+      "capital": 96487227,
+      "req": 16897222,
+      "nicap": 571.02,
       "cat": "1"
     },
     {
       "name": "Jesús María Montaño",
-      "capital": 187840294,
-      "req": 33479555,
-      "nicap": 561.06,
+      "capital": 188508693,
+      "req": 33511950,
+      "nicap": 562.51,
       "cat": "1"
     },
     {
       "name": "San Dionisio",
-      "capital": 33512569,
-      "req": 5992308,
-      "nicap": 559.26,
-      "cat": "1"
-    },
-    {
-      "name": "Acapiotzin",
-      "capital": 3320184,
-      "req": 623300,
-      "nicap": 532.68,
-      "cat": "1"
-    },
-    {
-      "name": "Tepeyac",
-      "capital": 121823902,
-      "req": 22893494,
-      "nicap": 532.13,
-      "cat": "1"
-    },
-    {
-      "name": "Unión de Servicios Allende",
-      "capital": 234393797,
-      "req": 44411600,
-      "nicap": 527.78,
+      "capital": 33495783,
+      "req": 6204735,
+      "nicap": 539.84,
       "cat": "1"
     },
     {
       "name": "José Carrillo García",
-      "capital": 42570708,
-      "req": 8137422,
-      "nicap": 523.15,
+      "capital": 43728815,
+      "req": 8191040,
+      "nicap": 533.86,
       "cat": "1"
     },
     {
-      "name": "Ahorro Campesino",
-      "capital": 38049348,
-      "req": 7337449,
-      "nicap": 518.56,
+      "name": "Tepeyac",
+      "capital": 122586205,
+      "req": 23016116,
+      "nicap": 532.61,
       "cat": "1"
     },
     {
-      "name": "San Rafael",
-      "capital": 1251344708,
-      "req": 242910979,
-      "nicap": 515.15,
+      "name": "Nueva Atemajac",
+      "capital": 8874841,
+      "req": 1668252,
+      "nicap": 531.98,
+      "cat": "1"
+    },
+    {
+      "name": "Unión de Servicios Allende",
+      "capital": 237669110,
+      "req": 44854888,
+      "nicap": 529.86,
       "cat": "1"
     },
     {
       "name": "Ten Apatz Tzotzob",
-      "capital": 58012214,
-      "req": 11278044,
-      "nicap": 514.38,
+      "capital": 58856955,
+      "req": 11324231,
+      "nicap": 519.74,
+      "cat": "1"
+    },
+    {
+      "name": "San Rafael",
+      "capital": 1266079981,
+      "req": 243810109,
+      "nicap": 519.29,
+      "cat": "1"
+    },
+    {
+      "name": "Ahorro Campesino",
+      "capital": 38173978,
+      "req": 7379857,
+      "nicap": 517.27,
       "cat": "1"
     },
     {
       "name": "Aguascalientes",
-      "capital": 16425315,
-      "req": 3244483,
-      "nicap": 506.25,
+      "capital": 16282329,
+      "req": 3202813,
+      "nicap": 508.38,
       "cat": "1"
     },
     {
-      "name": "Los Reyes",
-      "capital": 732411253,
-      "req": 152974211,
-      "nicap": 478.78,
-      "cat": "1"
-    },
-    {
-      "name": "Sistemas de Proyectos Organizados",
-      "capital": 8452872,
-      "req": 1802040,
-      "nicap": 469.07,
+      "name": "Acapiotzin",
+      "capital": 3306604,
+      "req": 660160,
+      "nicap": 500.88,
       "cat": "1"
     },
     {
       "name": "Comonfort",
-      "capital": 139392376,
-      "req": 29718684,
-      "nicap": 469.04,
+      "capital": 141801162,
+      "req": 29598113,
+      "nicap": 479.09,
+      "cat": "1"
+    },
+    {
+      "name": "Los Reyes",
+      "capital": 737841945,
+      "req": 154417957,
+      "nicap": 477.82,
       "cat": "1"
     },
     {
       "name": "Esperanza Indígena Zapoteca",
-      "capital": 42176914,
-      "req": 9089482,
-      "nicap": 464.02,
+      "capital": 43350668,
+      "req": 9080587,
+      "nicap": 477.4,
       "cat": "1"
     },
     {
-      "name": "Rosario",
-      "capital": 273624193,
-      "req": 59794032,
-      "nicap": 457.61,
-      "cat": "1"
-    },
-    {
-      "name": "Real del Potosí",
-      "capital": 2659616525,
-      "req": 584757616,
-      "nicap": 454.82,
+      "name": "Sistemas de Proyectos Organizados",
+      "capital": 8628118,
+      "req": 1836523,
+      "nicap": 469.81,
       "cat": "1"
     },
     {
       "name": "Atemajac",
-      "capital": 308139355,
-      "req": 68575565,
-      "nicap": 449.34,
+      "capital": 312978080,
+      "req": 68217478,
+      "nicap": 458.79,
+      "cat": "1"
+    },
+    {
+      "name": "Rosario",
+      "capital": 279454056,
+      "req": 61218165,
+      "nicap": 456.49,
+      "cat": "1"
+    },
+    {
+      "name": "Real del Potosí",
+      "capital": 2680739886,
+      "req": 591542805,
+      "nicap": 453.18,
       "cat": "1"
     },
     {
       "name": "Costa Alegre",
-      "capital": 14183193,
-      "req": 3190585,
-      "nicap": 444.53,
-      "cat": "1"
-    },
-    {
-      "name": "Sierra de San Juan",
-      "capital": 35825137,
-      "req": 8315464,
-      "nicap": 430.83,
-      "cat": "1"
-    },
-    {
-      "name": "Tomatlán",
-      "capital": 62888698,
-      "req": 14624230,
-      "nicap": 430.03,
-      "cat": "1"
-    },
-    {
-      "name": "CSN Coop Fin",
-      "capital": 920759707,
-      "req": 217241263,
-      "nicap": 423.84,
+      "capital": 14295775,
+      "req": 3289587,
+      "nicap": 434.58,
       "cat": "1"
     },
     {
       "name": "Sakatekapan",
-      "capital": 11314339,
-      "req": 2677025,
-      "nicap": 422.65,
+      "capital": 11552159,
+      "req": 2660275,
+      "nicap": 434.25,
       "cat": "1"
     },
     {
-      "name": "Fondo Solidario",
-      "capital": 12086757,
-      "req": 2902388,
-      "nicap": 416.44,
+      "name": "CSN Coop Fin",
+      "capital": 929401428,
+      "req": 219083368,
+      "nicap": 424.22,
       "cat": "1"
     },
     {
-      "name": "Progreso García",
-      "capital": 54782161,
-      "req": 13201827,
-      "nicap": 414.96,
+      "name": "Tomatlán",
+      "capital": 63699313,
+      "req": 15029381,
+      "nicap": 423.83,
+      "cat": "1"
+    },
+    {
+      "name": "Sierra de San Juan",
+      "capital": 35554681,
+      "req": 8451275,
+      "nicap": 420.7,
       "cat": "1"
     },
     {
       "name": "Nuevo México",
-      "capital": 104811030,
-      "req": 25531180,
-      "nicap": 410.52,
+      "capital": 105042176,
+      "req": 25329125,
+      "nicap": 414.71,
       "cat": "1"
     },
     {
-      "name": "San Andrés Coyutla",
-      "capital": 100635869,
-      "req": 24911049,
-      "nicap": 403.98,
+      "name": "Progreso García",
+      "capital": 55358253,
+      "req": 13445041,
+      "nicap": 411.74,
       "cat": "1"
     },
     {
-      "name": "Tala",
-      "capital": 6657386,
-      "req": 1665811,
-      "nicap": 399.65,
-      "cat": "1"
-    },
-    {
-      "name": "Tzaulán",
-      "capital": 46406631,
-      "req": 11669909,
-      "nicap": 397.66,
-      "cat": "1"
-    },
-    {
-      "name": "Itzaez",
-      "capital": 22837612,
-      "req": 5751518,
-      "nicap": 397.07,
-      "cat": "1"
-    },
-    {
-      "name": "Talpense",
-      "capital": 38901297,
-      "req": 9895166,
-      "nicap": 393.13,
-      "cat": "1"
-    },
-    {
-      "name": "San Pablo",
-      "capital": 505769229,
-      "req": 130778918,
-      "nicap": 386.74,
+      "name": "Fondo Solidario",
+      "capital": 12172715,
+      "req": 2976748,
+      "nicap": 408.93,
       "cat": "1"
     },
     {
       "name": "Dr. Arroyo",
-      "capital": 65820897,
-      "req": 17157116,
-      "nicap": 383.64,
+      "capital": 67106225,
+      "req": 16776955,
+      "nicap": 399.99,
       "cat": "1"
     },
     {
-      "name": "Tlajomulco",
-      "capital": 258868764,
-      "req": 67972219,
-      "nicap": 380.84,
+      "name": "Tzaulán",
+      "capital": 47042724,
+      "req": 11780960,
+      "nicap": 399.31,
       "cat": "1"
     },
     {
-      "name": "La Huerta",
-      "capital": 67804684,
-      "req": 18069193,
-      "nicap": 375.25,
+      "name": "Tala",
+      "capital": 6693640,
+      "req": 1680220,
+      "nicap": 398.38,
       "cat": "1"
     },
     {
-      "name": "15 de Mayo",
-      "capital": 377126581,
-      "req": 100750085,
-      "nicap": 374.32,
+      "name": "San Andrés Coyutla",
+      "capital": 102357084,
+      "req": 25841665,
+      "nicap": 396.09,
       "cat": "1"
     },
     {
-      "name": "Tamazula",
-      "capital": 771545653,
-      "req": 206775440,
-      "nicap": 373.13,
+      "name": "Talpense",
+      "capital": 38965618,
+      "req": 9891826,
+      "nicap": 393.92,
+      "cat": "1"
+    },
+    {
+      "name": "San Pablo",
+      "capital": 511639112,
+      "req": 130814527,
+      "nicap": 391.12,
+      "cat": "1"
+    },
+    {
+      "name": "Itzaez",
+      "capital": 23025078,
+      "req": 5978623,
+      "nicap": 385.12,
       "cat": "1"
     },
     {
       "name": "Sta. María de Guadalupe",
-      "capital": 86334787,
-      "req": 23145711,
-      "nicap": 373.01,
+      "capital": 87793345,
+      "req": 22850302,
+      "nicap": 384.21,
+      "cat": "1"
+    },
+    {
+      "name": "Tlajomulco",
+      "capital": 261392553,
+      "req": 68577080,
+      "nicap": 381.17,
+      "cat": "1"
+    },
+    {
+      "name": "Tamazula",
+      "capital": 783935775,
+      "req": 207081974,
+      "nicap": 378.56,
       "cat": "1"
     },
     {
       "name": "José Ma. Velasco",
-      "capital": 80823767,
-      "req": 21944962,
-      "nicap": 368.3,
+      "capital": 81523484,
+      "req": 21812290,
+      "nicap": 373.75,
+      "cat": "1"
+    },
+    {
+      "name": "15 de Mayo",
+      "capital": 381362903,
+      "req": 102797080,
+      "nicap": 370.99,
+      "cat": "1"
+    },
+    {
+      "name": "La Huerta",
+      "capital": 68805144,
+      "req": 18579618,
+      "nicap": 370.33,
       "cat": "1"
     },
     {
       "name": "Polotitlán",
-      "capital": 47491845,
-      "req": 12961027,
-      "nicap": 366.42,
-      "cat": "1"
-    },
-    {
-      "name": "Kafen Tomin",
-      "capital": 26542924,
-      "req": 7280191,
-      "nicap": 364.59,
-      "cat": "1"
-    },
-    {
-      "name": "Cortázar",
-      "capital": 210179525,
-      "req": 57764997,
-      "nicap": 363.85,
+      "capital": 48735930,
+      "req": 13180342,
+      "nicap": 369.76,
       "cat": "1"
     },
     {
       "name": "Tuxca",
-      "capital": 8568189,
-      "req": 2395883,
-      "nicap": 357.62,
+      "capital": 8994656,
+      "req": 2458340,
+      "nicap": 365.88,
+      "cat": "1"
+    },
+    {
+      "name": "Cortázar",
+      "capital": 210840354,
+      "req": 58195995,
+      "nicap": 362.29,
       "cat": "1"
     },
     {
       "name": "José Ma. Mercado",
-      "capital": 351828314,
-      "req": 98569669,
-      "nicap": 356.93,
-      "cat": "1"
-    },
-    {
-      "name": "Yolomecatl",
-      "capital": 76960002,
-      "req": 21966787,
-      "nicap": 350.35,
+      "capital": 354877284,
+      "req": 101271752,
+      "nicap": 350.42,
       "cat": "1"
     },
     {
       "name": "Coroneo",
-      "capital": 11024131,
-      "req": 3176977,
-      "nicap": 347.0,
+      "capital": 11118883,
+      "req": 3191845,
+      "nicap": 348.35,
+      "cat": "1"
+    },
+    {
+      "name": "Yolomecatl",
+      "capital": 77887749,
+      "req": 22395739,
+      "nicap": 347.78,
       "cat": "1"
     },
     {
       "name": "Progreso de Vicente Guerrero",
-      "capital": 138920464,
-      "req": 40606241,
-      "nicap": 342.12,
+      "capital": 142629785,
+      "req": 41178508,
+      "nicap": 346.37,
+      "cat": "1"
+    },
+    {
+      "name": "Kafen Tomin",
+      "capital": 26737556,
+      "req": 7723303,
+      "nicap": 346.19,
       "cat": "1"
     },
     {
       "name": "Caja de los Telefonistas",
-      "capital": 4475772708,
-      "req": 1313248442,
-      "nicap": 340.82,
-      "cat": "1"
-    },
-    {
-      "name": "Regional Serrana",
-      "capital": 80738664,
-      "req": 23854951,
-      "nicap": 338.46,
+      "capital": 4491973939,
+      "req": 1328224364,
+      "nicap": 338.19,
       "cat": "1"
     },
     {
       "name": "Gonzalo Vega",
-      "capital": 1480340981,
-      "req": 437446955,
-      "nicap": 338.4,
+      "capital": 1492779025,
+      "req": 442018606,
+      "nicap": 337.72,
       "cat": "1"
     },
     {
       "name": "Guachinango",
-      "capital": 233727543,
-      "req": 69184307,
-      "nicap": 337.83,
+      "capital": 233951001,
+      "req": 70043839,
+      "nicap": 334.01,
+      "cat": "1"
+    },
+    {
+      "name": "Regional Serrana",
+      "capital": 80705497,
+      "req": 24196761,
+      "nicap": 333.54,
       "cat": "1"
     },
     {
       "name": "Tata Vasco",
-      "capital": 122522854,
-      "req": 37125569,
-      "nicap": 330.02,
+      "capital": 121173763,
+      "req": 36961079,
+      "nicap": 327.84,
       "cat": "1"
     },
     {
       "name": "Sagrada Familia",
-      "capital": 250084337,
-      "req": 77074997,
-      "nicap": 324.47,
-      "cat": "1"
-    },
-    {
-      "name": "Oblatos",
-      "capital": 779387730,
-      "req": 241227316,
-      "nicap": 323.09,
+      "capital": 253584381,
+      "req": 77578041,
+      "nicap": 326.88,
       "cat": "1"
     },
     {
       "name": "Chavinda",
-      "capital": 200399394,
-      "req": 62963232,
-      "nicap": 318.28,
+      "capital": 204377052,
+      "req": 63568218,
+      "nicap": 321.51,
+      "cat": "1"
+    },
+    {
+      "name": "Oblatos",
+      "capital": 789445540,
+      "req": 249495345,
+      "nicap": 316.42,
       "cat": "1"
     },
     {
       "name": "Lagunillas",
-      "capital": 188212335,
-      "req": 60580801,
-      "nicap": 310.68,
-      "cat": "1"
-    },
-    {
-      "name": "Fray Juan Calero",
-      "capital": 181138152,
-      "req": 58819448,
-      "nicap": 307.96,
-      "cat": "1"
-    },
-    {
-      "name": "Chiquiliztli",
-      "capital": 62090339,
-      "req": 20373083,
-      "nicap": 304.77,
-      "cat": "1"
-    },
-    {
-      "name": "Las Huastecas",
-      "capital": 633385271,
-      "req": 208023564,
-      "nicap": 304.48,
-      "cat": "1"
-    },
-    {
-      "name": "IFR Tlapanaltomin",
-      "capital": 14364570,
-      "req": 4734076,
-      "nicap": 303.43,
-      "cat": "1"
-    },
-    {
-      "name": "Morelia Valladolid",
-      "capital": 2568439599,
-      "req": 856765685,
-      "nicap": 299.78,
-      "cat": "1"
-    },
-    {
-      "name": "Suljaa",
-      "capital": 55929517,
-      "req": 18745843,
-      "nicap": 298.36,
-      "cat": "1"
-    },
-    {
-      "name": "Nuevo Ideal",
-      "capital": 425705348,
-      "req": 143968195,
-      "nicap": 295.69,
-      "cat": "1"
-    },
-    {
-      "name": "La Guadalupana",
-      "capital": 79415537,
-      "req": 27529585,
-      "nicap": 288.47,
+      "capital": 189682061,
+      "req": 61818489,
+      "nicap": 306.84,
       "cat": "1"
     },
     {
       "name": "Valle de Guadalupe",
-      "capital": 137867818,
-      "req": 47864553,
-      "nicap": 288.04,
+      "capital": 142030662,
+      "req": 46524811,
+      "nicap": 305.28,
       "cat": "1"
     },
     {
-      "name": "Sahuayo",
-      "capital": 173658990,
-      "req": 61386801,
-      "nicap": 282.89,
+      "name": "Morelia Valladolid",
+      "capital": 2598724033,
+      "req": 851608692,
+      "nicap": 305.15,
+      "cat": "1"
+    },
+    {
+      "name": "Fray Juan Calero",
+      "capital": 181781166,
+      "req": 59607605,
+      "nicap": 304.96,
+      "cat": "1"
+    },
+    {
+      "name": "IFR Tlapanaltomin",
+      "capital": 14470707,
+      "req": 4760390,
+      "nicap": 303.98,
+      "cat": "1"
+    },
+    {
+      "name": "Las Huastecas",
+      "capital": 641824186,
+      "req": 211255751,
+      "nicap": 303.81,
+      "cat": "1"
+    },
+    {
+      "name": "Chiquiliztli",
+      "capital": 63060128,
+      "req": 20784573,
+      "nicap": 303.4,
+      "cat": "1"
+    },
+    {
+      "name": "Suljaa",
+      "capital": 56036788,
+      "req": 18675076,
+      "nicap": 300.06,
+      "cat": "1"
+    },
+    {
+      "name": "Nuevo Ideal",
+      "capital": 426781780,
+      "req": 146130258,
+      "nicap": 292.06,
+      "cat": "1"
+    },
+    {
+      "name": "La Guadalupana",
+      "capital": 81006182,
+      "req": 27948995,
+      "nicap": 289.84,
       "cat": "1"
     },
     {
       "name": "Cerano",
-      "capital": 1154331666,
-      "req": 408427539,
-      "nicap": 282.63,
-      "cat": "1"
-    },
-    {
-      "name": "Manzanillo",
-      "capital": 39760795,
-      "req": 14123690,
-      "nicap": 281.52,
-      "cat": "1"
-    },
-    {
-      "name": "Yanga",
-      "capital": 329721494,
-      "req": 118165910,
-      "nicap": 279.03,
-      "cat": "1"
-    },
-    {
-      "name": "Cristóbal Colón",
-      "capital": 1197738110,
-      "req": 430703546,
-      "nicap": 278.09,
+      "capital": 1174200350,
+      "req": 411529843,
+      "nicap": 285.33,
       "cat": "1"
     },
     {
       "name": "Mitras",
-      "capital": 154333893,
-      "req": 56267257,
-      "nicap": 274.29,
+      "capital": 156923984,
+      "req": 55131235,
+      "nicap": 284.64,
       "cat": "1"
     },
     {
-      "name": "San Sebastián del Oeste",
-      "capital": 13234567,
-      "req": 4829348,
-      "nicap": 274.04,
+      "name": "San Isidro",
+      "capital": 10703407,
+      "req": 3783192,
+      "nicap": 282.92,
       "cat": "1"
     },
     {
-      "name": "Teocelo",
-      "capital": 22499192,
-      "req": 8226957,
-      "nicap": 273.48,
+      "name": "Cristóbal Colón",
+      "capital": 1223188230,
+      "req": 437225901,
+      "nicap": 279.76,
       "cat": "1"
     },
     {
       "name": "Sur de Jalisco",
-      "capital": 76370030,
-      "req": 27933407,
-      "nicap": 273.4,
+      "capital": 77300848,
+      "req": 27758119,
+      "nicap": 278.48,
+      "cat": "1"
+    },
+    {
+      "name": "Yanga",
+      "capital": 332229643,
+      "req": 119535978,
+      "nicap": 277.93,
+      "cat": "1"
+    },
+    {
+      "name": "Manzanillo",
+      "capital": 39163648,
+      "req": 14153727,
+      "nicap": 276.7,
       "cat": "1"
     },
     {
       "name": "Tepic",
-      "capital": 13937366,
-      "req": 5097998,
-      "nicap": 273.39,
+      "capital": 13839782,
+      "req": 5061804,
+      "nicap": 273.42,
       "cat": "1"
     },
     {
-      "name": "Finagam",
-      "capital": 477922858,
-      "req": 177373822,
-      "nicap": 269.44,
-      "cat": "1"
-    },
-    {
-      "name": "Sta. Margarita",
-      "capital": 38708044,
-      "req": 14389726,
-      "nicap": 269.0,
-      "cat": "1"
-    },
-    {
-      "name": "Cihualpilli",
-      "capital": 195385517,
-      "req": 73401788,
-      "nicap": 266.19,
-      "cat": "1"
-    },
-    {
-      "name": "San Juan Bautista",
-      "capital": 21207711,
-      "req": 7973011,
-      "nicap": 265.99,
-      "cat": "1"
-    },
-    {
-      "name": "Santiaguito",
-      "capital": 13574872,
-      "req": 5168875,
-      "nicap": 262.63,
+      "name": "Teocelo",
+      "capital": 22777002,
+      "req": 8379636,
+      "nicap": 271.81,
       "cat": "1"
     },
     {
       "name": "San Miguel de Cruces",
-      "capital": 32349817,
-      "req": 12333065,
-      "nicap": 262.3,
+      "capital": 34036977,
+      "req": 12569784,
+      "nicap": 270.78,
+      "cat": "1"
+    },
+    {
+      "name": "Finagam",
+      "capital": 479117071,
+      "req": 177881337,
+      "nicap": 269.35,
+      "cat": "1"
+    },
+    {
+      "name": "Sahuayo",
+      "capital": 168278584,
+      "req": 62993605,
+      "nicap": 267.14,
+      "cat": "1"
+    },
+    {
+      "name": "Sta. Margarita",
+      "capital": 38953198,
+      "req": 14588822,
+      "nicap": 267.01,
+      "cat": "1"
+    },
+    {
+      "name": "Cihualpilli",
+      "capital": 196736906,
+      "req": 73697991,
+      "nicap": 266.95,
+      "cat": "1"
+    },
+    {
+      "name": "San Sebastián del Oeste",
+      "capital": 12980879,
+      "req": 4883043,
+      "nicap": 265.84,
+      "cat": "1"
+    },
+    {
+      "name": "San Juan Bautista",
+      "capital": 21194487,
+      "req": 7979584,
+      "nicap": 265.61,
+      "cat": "1"
+    },
+    {
+      "name": "Santiaguito",
+      "capital": 13515988,
+      "req": 5091702,
+      "nicap": 265.45,
       "cat": "1"
     },
     {
       "name": "Tonaya",
-      "capital": 20628253,
-      "req": 7867062,
-      "nicap": 262.21,
+      "capital": 20706800,
+      "req": 7915416,
+      "nicap": 261.6,
       "cat": "1"
     },
     {
       "name": "La Providencia",
-      "capital": 573559279,
-      "req": 219747514,
-      "nicap": 261.01,
-      "cat": "1"
-    },
-    {
-      "name": "Florencio Rosas de Querétaro",
-      "capital": 228935822,
-      "req": 88041827,
-      "nicap": 260.03,
+      "capital": 580032986,
+      "req": 223361978,
+      "nicap": 259.68,
       "cat": "1"
     },
     {
       "name": "9 de Agosto",
-      "capital": 128115657,
-      "req": 49723125,
-      "nicap": 257.66,
+      "capital": 128379923,
+      "req": 49691098,
+      "nicap": 258.36,
       "cat": "1"
     },
     {
       "name": "Villanueva",
-      "capital": 113660927,
-      "req": 44250759,
-      "nicap": 256.86,
-      "cat": "1"
-    },
-    {
-      "name": "Inmaculada",
-      "capital": 414635184,
-      "req": 161800564,
-      "nicap": 256.26,
-      "cat": "1"
-    },
-    {
-      "name": "Pío Xii",
-      "capital": 377916094,
-      "req": 148188758,
-      "nicap": 255.02,
-      "cat": "1"
-    },
-    {
-      "name": "Buenos Aires",
-      "capital": 292473792,
-      "req": 114875115,
-      "nicap": 254.6,
+      "capital": 115370165,
+      "req": 44833615,
+      "nicap": 257.33,
       "cat": "1"
     },
     {
       "name": "Fesolidaridad",
-      "capital": 15793998,
-      "req": 6266868,
-      "nicap": 252.02,
+      "capital": 15962935,
+      "req": 6226551,
+      "nicap": 256.37,
+      "cat": "1"
+    },
+    {
+      "name": "Pío Xii",
+      "capital": 382354074,
+      "req": 149412249,
+      "nicap": 255.91,
+      "cat": "1"
+    },
+    {
+      "name": "Inmaculada",
+      "capital": 415454521,
+      "req": 162886641,
+      "nicap": 255.06,
+      "cat": "1"
+    },
+    {
+      "name": "Florencio Rosas de Querétaro",
+      "capital": 229134411,
+      "req": 90184325,
+      "nicap": 254.07,
+      "cat": "1"
+    },
+    {
+      "name": "Buenos Aires",
+      "capital": 291054532,
+      "req": 115053234,
+      "nicap": 252.97,
       "cat": "1"
     },
     {
       "name": "Santa María del Oro",
-      "capital": 45492046,
-      "req": 18227022,
-      "nicap": 249.59,
+      "capital": 45926651,
+      "req": 18310845,
+      "nicap": 250.82,
       "cat": "1"
     },
     {
       "name": "San José de Casimiro",
-      "capital": 114274035,
-      "req": 46205004,
-      "nicap": 247.32,
+      "capital": 115751617,
+      "req": 46520981,
+      "nicap": 248.82,
       "cat": "1"
     },
     {
       "name": "Peñitas",
-      "capital": 74403369,
-      "req": 30484923,
-      "nicap": 244.07,
-      "cat": "1"
-    },
-    {
-      "name": "Puente de Camotlán",
-      "capital": 18944023,
-      "req": 7782031,
-      "nicap": 243.43,
-      "cat": "1"
-    },
-    {
-      "name": "Zapotitlán",
-      "capital": 21201849,
-      "req": 8853072,
-      "nicap": 239.49,
+      "capital": 74942398,
+      "req": 30744834,
+      "nicap": 243.76,
       "cat": "1"
     },
     {
       "name": "Fama",
-      "capital": 24871907,
-      "req": 10397760,
-      "nicap": 239.2,
+      "capital": 25072162,
+      "req": 10385768,
+      "nicap": 241.41,
+      "cat": "1"
+    },
+    {
+      "name": "Puente de Camotlán",
+      "capital": 19203287,
+      "req": 8007041,
+      "nicap": 239.83,
       "cat": "1"
     },
     {
       "name": "Santa María",
-      "capital": 6988322,
-      "req": 2930590,
-      "nicap": 238.46,
-      "cat": "1"
-    },
-    {
-      "name": "Depac Poblana",
-      "capital": 60158905,
-      "req": 25559471,
-      "nicap": 235.37,
+      "capital": 7033435,
+      "req": 2962628,
+      "nicap": 237.41,
       "cat": "1"
     },
     {
       "name": "Arturo Márquez Aguilar",
-      "capital": 44480949,
-      "req": 18904394,
-      "nicap": 235.29,
+      "capital": 44832885,
+      "req": 18932567,
+      "nicap": 236.8,
+      "cat": "1"
+    },
+    {
+      "name": "Depac Poblana",
+      "capital": 60825719,
+      "req": 25744176,
+      "nicap": 236.27,
+      "cat": "1"
+    },
+    {
+      "name": "Zapotitlán",
+      "capital": 20961552,
+      "req": 8963986,
+      "nicap": 233.84,
       "cat": "1"
     },
     {
       "name": "Acreimex",
-      "capital": 1765013034,
-      "req": 755471829,
-      "nicap": 233.63,
-      "cat": "1"
-    },
-    {
-      "name": "UNIFAM",
-      "capital": 36344933,
-      "req": 15716432,
-      "nicap": 231.25,
+      "capital": 1793364715,
+      "req": 768701426,
+      "nicap": 233.3,
       "cat": "1"
     },
     {
       "name": "Popular Mexicana",
-      "capital": 18715488783,
-      "req": 8110311788,
-      "nicap": 230.76,
-      "cat": "1"
-    },
-    {
-      "name": "Red Eco de la Montaña",
-      "capital": 104088463,
-      "req": 46145910,
-      "nicap": 225.56,
+      "capital": 18987960338,
+      "req": 8211704140,
+      "nicap": 231.23,
       "cat": "1"
     },
     {
       "name": "San Bernardino",
-      "capital": 9447995,
-      "req": 4232746,
-      "nicap": 223.21,
+      "capital": 9449173,
+      "req": 4152021,
+      "nicap": 227.58,
       "cat": "1"
     },
     {
-      "name": "Agustín de Iturbide",
-      "capital": 347984130,
-      "req": 158750915,
-      "nicap": 219.2,
-      "cat": "1"
-    },
-    {
-      "name": "Popular Cristo Rey",
-      "capital": 11212948,
-      "req": 5256751,
-      "nicap": 213.31,
-      "cat": "1"
-    },
-    {
-      "name": "SMG",
-      "capital": 501921980,
-      "req": 237630914,
-      "nicap": 211.22,
-      "cat": "1"
-    },
-    {
-      "name": "Hipódromo",
-      "capital": 745793463,
-      "req": 358570015,
-      "nicap": 207.99,
-      "cat": "1"
-    },
-    {
-      "name": "Cerro de la Silla",
-      "capital": 97545995,
-      "req": 47504993,
-      "nicap": 205.34,
+      "name": "UNIFAM",
+      "capital": 36018081,
+      "req": 15874904,
+      "nicap": 226.89,
       "cat": "1"
     },
     {
       "name": "Galeana",
-      "capital": 27120108,
-      "req": 13300136,
-      "nicap": 203.91,
+      "capital": 30546151,
+      "req": 13487524,
+      "nicap": 226.48,
       "cat": "1"
     },
     {
-      "name": "Cuautitlán",
-      "capital": 6975332,
-      "req": 3424271,
-      "nicap": 203.7,
+      "name": "Red Eco de la Montaña",
+      "capital": 105582133,
+      "req": 46908552,
+      "nicap": 225.08,
       "cat": "1"
     },
     {
-      "name": "La Merced",
-      "capital": 30391345,
-      "req": 15203773,
-      "nicap": 199.89,
+      "name": "Agustín de Iturbide",
+      "capital": 357421192,
+      "req": 161388158,
+      "nicap": 221.47,
       "cat": "1"
     },
     {
-      "name": "Santiago Apóstol",
-      "capital": 245156883,
-      "req": 122821760,
-      "nicap": 199.6,
+      "name": "SMG",
+      "capital": 507100206,
+      "req": 239241539,
+      "nicap": 211.96,
+      "cat": "1"
+    },
+    {
+      "name": "Popular Cristo Rey",
+      "capital": 11178509,
+      "req": 5298635,
+      "nicap": 210.97,
+      "cat": "1"
+    },
+    {
+      "name": "Hipódromo",
+      "capital": 757934123,
+      "req": 360501142,
+      "nicap": 210.24,
+      "cat": "1"
+    },
+    {
+      "name": "Cerro de la Silla",
+      "capital": 98139109,
+      "req": 47618637,
+      "nicap": 206.09,
       "cat": "1"
     },
     {
       "name": "Yuriria",
-      "capital": 9317312,
-      "req": 4680569,
-      "nicap": 199.06,
+      "capital": 9473931,
+      "req": 4640105,
+      "nicap": 204.17,
+      "cat": "1"
+    },
+    {
+      "name": "Santiago Apóstol",
+      "capital": 246640407,
+      "req": 122717597,
+      "nicap": 200.98,
       "cat": "1"
     },
     {
       "name": "Tosepantomin",
-      "capital": 211581192,
-      "req": 109102660,
-      "nicap": 193.93,
+      "capital": 219418571,
+      "req": 110088201,
+      "nicap": 199.31,
+      "cat": "1"
+    },
+    {
+      "name": "La Merced",
+      "capital": 30056164,
+      "req": 15204485,
+      "nicap": 197.68,
       "cat": "1"
     },
     {
       "name": "Zongolica",
-      "capital": 73098357,
-      "req": 37909699,
-      "nicap": 192.82,
-      "cat": "1"
-    },
-    {
-      "name": "Nueva Galicia",
-      "capital": 22629895,
-      "req": 11793750,
-      "nicap": 191.88,
+      "capital": 76174820,
+      "req": 38716439,
+      "nicap": 196.75,
       "cat": "1"
     },
     {
       "name": "Santuario Guadalupano",
-      "capital": 59396262,
-      "req": 30961015,
-      "nicap": 191.84,
+      "capital": 58042417,
+      "req": 30902091,
+      "nicap": 187.83,
+      "cat": "1"
+    },
+    {
+      "name": "Nueva Galicia",
+      "capital": 22346249,
+      "req": 11975854,
+      "nicap": 186.59,
       "cat": "1"
     },
     {
       "name": "Juventino Rosas",
-      "capital": 225690039,
-      "req": 123670473,
-      "nicap": 182.49,
+      "capital": 230888120,
+      "req": 124511473,
+      "nicap": 185.44,
+      "cat": "1"
+    },
+    {
+      "name": "Cuautitlán",
+      "capital": 6825406,
+      "req": 3700890,
+      "nicap": 184.43,
       "cat": "1"
     },
     {
       "name": "Solidaria Jala",
-      "capital": 81404710,
-      "req": 45114819,
-      "nicap": 180.44,
+      "capital": 81613468,
+      "req": 45398700,
+      "nicap": 179.77,
       "cat": "1"
     },
     {
-      "name": "Inmaculada Concepción",
+      "name": "Inmaculada Concepción 2/",
       "capital": 162617058,
       "req": 92611270,
       "nicap": 175.59,
       "cat": "1"
     },
     {
+      "name": "Tecolotlán 3/",
+      "capital": 20938847,
+      "req": 13572642,
+      "nicap": 154.27,
+      "cat": "1"
+    },
+    {
       "name": "Tecuala",
-      "capital": 26373389,
-      "req": 16515787,
-      "nicap": 159.69,
+      "capital": 25674074,
+      "req": 16830967,
+      "nicap": 152.54,
       "cat": "1"
     },
     {
-      "name": "Tecolotlán",
-      "capital": 20840978,
-      "req": 13650632,
-      "nicap": 152.67,
-      "cat": "1"
-    },
-    {
-      "name": "San Isidro 2/",
-      "capital": null,
-      "req": null,
-      "nicap": null,
-      "cat": null
-    },
-    {
-      "name": "San Juan Bosco",
+      "name": "San Juan Bosco 4/",
       "capital": null,
       "req": null,
       "nicap": null,

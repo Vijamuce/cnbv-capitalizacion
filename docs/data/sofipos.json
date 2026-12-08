@@ -1,279 +1,263 @@
 {
-  "cifras": "2026-08-31",
-  "publicado": "Corte 26 Oct 2026",
-  "source_url": "https://portafolioinfo.cnbv.gob.mx/PortafolioInformacion/ICAP_SOFIPOS_202608.pdf",
+  "cifras": "2026-09-30",
+  "publicado": "Corte 08 Dec 2026",
+  "source_url": "https://portafolioinfo.cnbv.gob.mx/PortafolioInformacion/ICAP_SOFIPOS_202609.pdf",
   "index": 195.98,
   "min_regulatorio": "131%",
   "rows": [
     {
+      "name": "Finso",
+      "capital": 13504890,
+      "req": 1321590,
+      "nicap": 1022.0,
+      "cat": "1",
+      "fed": "Atlántico Pacífico"
+    },
+    {
       "name": "Súmate",
-      "capital": 80957181,
-      "req": 9461483,
-      "nicap": 856.0,
+      "capital": 79242468,
+      "req": 9683115,
+      "nicap": 818.0,
       "cat": "1",
       "fed": "Atlántico Pacífico"
     },
     {
       "name": "Credicapital",
-      "capital": 128642151,
-      "req": 22180549,
-      "nicap": 580.0,
-      "cat": "1",
-      "fed": "Atlántico Pacífico"
-    },
-    {
-      "name": "Finsocial",
-      "capital": 7354938,
-      "req": 1357539,
-      "nicap": 542.0,
+      "capital": 130751897,
+      "req": 22177541,
+      "nicap": 590.0,
       "cat": "1",
       "fed": "Atlántico Pacífico"
     },
     {
       "name": "Crediclub",
-      "capital": 1294635771,
-      "req": 343743243,
-      "nicap": 377.0,
-      "cat": "1",
-      "fed": "Atlántico Pacífico"
-    },
-    {
-      "name": "Grensa",
-      "capital": 1947257,
-      "req": 638255,
-      "nicap": 305.0,
+      "capital": 1252485936,
+      "req": 346009754,
+      "nicap": 362.0,
       "cat": "1",
       "fed": "Atlántico Pacífico"
     },
     {
       "name": "Finamigo",
-      "capital": 138222726,
-      "req": 52697476,
-      "nicap": 262.0,
+      "capital": 145140135,
+      "req": 53934033,
+      "nicap": 269.0,
       "cat": "1",
       "fed": "Atlántico Pacífico"
     },
     {
-      "name": "Ku-Bo",
-      "capital": 137864013,
-      "req": 72275170,
-      "nicap": 191.0,
+      "name": "Grensa",
+      "capital": 1427634,
+      "req": 637564,
+      "nicap": 224.0,
       "cat": "1",
       "fed": "Atlántico Pacífico"
     },
     {
       "name": "Fondeadora",
-      "capital": 122646547,
-      "req": 85180036,
-      "nicap": 144.0,
+      "capital": 146431508,
+      "req": 96234970,
+      "nicap": 152.0,
+      "cat": "1",
+      "fed": "Atlántico Pacífico"
+    },
+    {
+      "name": "Ku-Bo",
+      "capital": 114968300,
+      "req": 75678366,
+      "nicap": 152.0,
       "cat": "1",
       "fed": "Atlántico Pacífico"
     },
     {
       "name": "Klar",
-      "capital": 1175165583,
-      "req": 846414638,
-      "nicap": 139.0,
+      "capital": 1194744117,
+      "req": 882627611,
+      "nicap": 135.0,
       "cat": "1",
       "fed": "Atlántico Pacífico"
     },
     {
       "name": "Opciones Empresariales",
-      "capital": 231072136,
-      "req": 173643214,
-      "nicap": 133.0,
+      "capital": 240022374,
+      "req": 182417366,
+      "nicap": 132.0,
       "cat": "1",
       "fed": "Atlántico Pacífico"
     },
     {
-      "name": "Acción y Evolución",
-      "capital": null,
-      "req": null,
-      "nicap": null,
-      "cat": null,
-      "fed": "Fine servicios"
-    },
-    {
       "name": "Ictineo",
-      "capital": 42280216,
-      "req": 353830,
-      "nicap": 11949.0,
+      "capital": 38528271,
+      "req": 293177,
+      "nicap": 13142.0,
       "cat": "1",
       "fed": "Fine servicios"
     },
     {
       "name": "Porvenir",
-      "capital": 5803222,
-      "req": 103204,
-      "nicap": 5623.0,
+      "capital": 5830052,
+      "req": 106899,
+      "nicap": 5454.0,
       "cat": "1",
       "fed": "Fine servicios"
     },
     {
       "name": "Financiera Más",
-      "capital": 24310539,
-      "req": 705812,
-      "nicap": 3444.0,
+      "capital": 21926715,
+      "req": 773139,
+      "nicap": 2836.0,
       "cat": "1",
       "fed": "Fine servicios"
     },
     {
       "name": "Unagra",
-      "capital": 282682088,
-      "req": 91353167,
-      "nicap": 309.0,
+      "capital": 274264910,
+      "req": 94762598,
+      "nicap": 289.0,
       "cat": "1",
       "fed": "Fine servicios"
     },
     {
       "name": "F Broxel",
-      "capital": 45002859,
-      "req": 22362354,
-      "nicap": 201.0,
-      "cat": "1",
-      "fed": "Fine servicios"
-    },
-    {
-      "name": "Fincomún",
-      "capital": 427455385,
-      "req": 311567830,
-      "nicap": 137.0,
+      "capital": 43829126,
+      "req": 24789758,
+      "nicap": 177.0,
       "cat": "1",
       "fed": "Fine servicios"
     },
     {
       "name": "Financiera Sustentable",
-      "capital": 3164882054,
-      "req": 2353989106,
-      "nicap": 134.0,
+      "capital": 3457063978,
+      "req": 2495087796,
+      "nicap": 139.0,
       "cat": "1",
       "fed": "Fine servicios"
     },
     {
       "name": "Libertad",
-      "capital": 464070535,
-      "req": 351213313,
-      "nicap": 132.0,
+      "capital": 473707880,
+      "req": 351777531,
+      "nicap": 135.0,
       "cat": "1",
       "fed": "Fine servicios"
     },
     {
+      "name": "Fincomún",
+      "capital": 377996938,
+      "req": 303369054,
+      "nicap": 125.0,
+      "cat": "2",
+      "fed": "Fine servicios"
+    },
+    {
       "name": "Unete",
-      "capital": 45111987,
-      "req": 14127923,
-      "nicap": 319.0,
+      "capital": 45432091,
+      "req": 14134924,
+      "nicap": 321.0,
       "cat": "1",
       "fed": "Fortaleza Social"
     },
     {
       "name": "Operaciones de tu Lado",
-      "capital": 46048008,
-      "req": 22762965,
-      "nicap": 202.0,
+      "capital": 46209726,
+      "req": 23169963,
+      "nicap": 199.0,
       "cat": "1",
       "fed": "Fortaleza Social"
     },
     {
       "name": "Paso Seguro",
-      "capital": 8689685,
-      "req": 5067386,
-      "nicap": 171.0,
-      "cat": "1",
-      "fed": "Fortaleza Social"
-    },
-    {
-      "name": "Capital Activo",
-      "capital": null,
-      "req": null,
-      "nicap": null,
-      "cat": null,
-      "fed": "Fortaleza Social"
-    },
-    {
-      "name": "Stori",
-      "capital": 1323107004,
-      "req": 922668930,
-      "nicap": 143.0,
+      "capital": 8319266,
+      "req": 5111124,
+      "nicap": 163.0,
       "cat": "1",
       "fed": "Fortaleza Social"
     },
     {
       "name": "SAE",
-      "capital": 104493060,
-      "req": 76467552,
+      "capital": 108921861,
+      "req": 79404005,
       "nicap": 137.0,
       "cat": "1",
       "fed": "Fortaleza Social"
     },
     {
-      "name": "Impulso",
-      "capital": 24162867,
-      "req": 6374,
-      "nicap": 379081.0,
+      "name": "Stori",
+      "capital": 1267217346,
+      "req": 949944763,
+      "nicap": 133.0,
       "cat": "1",
-      "fed": "Victoria Popular"
+      "fed": "Fortaleza Social"
     },
     {
-      "name": "TRAFALGAR",
-      "capital": 126191874,
-      "req": 3202188,
-      "nicap": 3941.0,
+      "name": "Impulso",
+      "capital": 23729369,
+      "req": 48049,
+      "nicap": 49386.0,
       "cat": "1",
       "fed": "Victoria Popular"
     },
     {
       "name": "Sofiexpress",
-      "capital": 1428142532,
-      "req": 81841843,
-      "nicap": 1745.0,
+      "capital": 1362056532,
+      "req": 79683149,
+      "nicap": 1709.0,
+      "cat": "1",
+      "fed": "Victoria Popular"
+    },
+    {
+      "name": "TRAFALGAR",
+      "capital": 129241660,
+      "req": 14410064,
+      "nicap": 897.0,
       "cat": "1",
       "fed": "Victoria Popular"
     },
     {
       "name": "Premo",
-      "capital": 287052638,
-      "req": 45233631,
-      "nicap": 635.0,
+      "capital": 290282533,
+      "req": 47379451,
+      "nicap": 613.0,
       "cat": "1",
       "fed": "Victoria Popular"
     },
     {
       "name": "Monte de Piedad",
-      "capital": 863424810,
-      "req": 173214401,
-      "nicap": 498.0,
+      "capital": 848630471,
+      "req": 170140642,
+      "nicap": 499.0,
       "cat": "1",
       "fed": "Victoria Popular"
     },
     {
       "name": "Tamazula",
-      "capital": 72352331,
-      "req": 31225105,
+      "capital": 73155761,
+      "req": 31584846,
       "nicap": 232.0,
       "cat": "1",
       "fed": "Victoria Popular"
     },
     {
       "name": "Progressa",
-      "capital": 173046859,
-      "req": 103479760,
-      "nicap": 167.0,
-      "cat": "1",
-      "fed": "Victoria Popular"
-    },
-    {
-      "name": "Caja Bienestar",
-      "capital": 167739281,
-      "req": 117598063,
-      "nicap": 143.0,
+      "capital": 164702212,
+      "req": 104977202,
+      "nicap": 157.0,
       "cat": "1",
       "fed": "Victoria Popular"
     },
     {
       "name": "Multiplica",
-      "capital": 30050677,
-      "req": 21090722,
-      "nicap": 142.0,
+      "capital": 30660871,
+      "req": 21295732,
+      "nicap": 144.0,
+      "cat": "1",
+      "fed": "Victoria Popular"
+    },
+    {
+      "name": "Caja Bienestar",
+      "capital": 165965356,
+      "req": 119246738,
+      "nicap": 139.0,
       "cat": "1",
       "fed": "Victoria Popular"
     }
